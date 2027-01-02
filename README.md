@@ -2,6 +2,8 @@
 
 [По-русски](README.ru.md) · Version 0.1.0 · [MIT license](LICENSE)
 
+**Use Callweft in Codex** · [Install the desktop plugin](https://github.com/justkamalov/codex-plugins#callweft) from the [Callweft & Frameproof catalog](https://github.com/justkamalov/codex-plugins).
+
 **A customer clicked once and got two orders. Which file would you open first?**
 Give Callweft a few words from the report. It looks for matching names in your code and points you to the order function, the button handler and a related test.
 
